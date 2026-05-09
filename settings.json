@@ -1,0 +1,9 @@
+{
+    "cmake.cmakePath": "C:/Users/asteinbach/Documents/cmake-4.0.2-windows-x86_64/bin/cmake.exe",
+    "cmake.environment": {
+        "PATH": "C:\\msys64\\ucrt64\\bin;C:\\Users\\asteinbach\\Documents\\cmake-4.0.2-windows-x86_64\\bin"
+    },
+    "cmake.buildEnvironment": {
+        "PATH": "C:\\msys64\\ucrt64\\bin;C:\\Users\\asteinbach\\Documents\\cmake-4.0.2-windows-x86_64\\bin"
+    }
+}
